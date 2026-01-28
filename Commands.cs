@@ -104,7 +104,8 @@ namespace MaggotRebalance.Commands
 
         public bool Execute(ArraySegment<string> arguments, ICommandSender sender, out string response)
         {
-            EventHandlers.SetFacilityBlackout(300f); // 5 minutes
+            //EventHandlers.SetFacilityBlackout(300f); // 5 minutes
+            FacilityUtilities.SetFacilityBlackout(300f);
             response = "Facility lights have been disabled.";
             return true;
         }

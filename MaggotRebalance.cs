@@ -9,7 +9,7 @@ namespace MaggotRebalance
         public override string Name => "MaggotRebalance";
         public override string Author => "InfernoStax";
         public override string Description => "Balance the maggots";
-        public override Version Version => new Version(0, 1, 0);
+        public override Version Version => new Version(0, 2, 0);
         public override Version RequiredApiVersion => new Version(1, 1, 5);
 
 
@@ -29,7 +29,7 @@ namespace MaggotRebalance
             //scp skele soon
 
             //maggot event
-            MaggotEvents.OnTitanRoundStarted += _handlers.OnTitanRound;
+            MaggotEvents.OnTitanRoundStarted += _handlers.OnTitanRoundStart;
             MaggotEvents.OnPagesRoundStarted += _handlers.OnPagesRoundStart;
 
             Logger.Info("MaggotBalance plugin enabled. Stats will apply upon player spawn.");
@@ -44,7 +44,7 @@ namespace MaggotRebalance
             PlayerEvents.ZoneChanged -= _handlers.OnZoneEntered;
             ServerEvents.RoundStarting -= _handlers.OnRoundStarting;
             PlayerEvents.FlippedCoin -= _handlers.OnCoinFlipped;
-            MaggotEvents.OnTitanRoundStarted -= _handlers.OnTitanRound;
+            MaggotEvents.OnTitanRoundStarted -= _handlers.OnTitanRoundStart;
             MaggotEvents.OnPagesRoundStarted -= _handlers.OnPagesRoundStart;
             _handlers = null;
         }

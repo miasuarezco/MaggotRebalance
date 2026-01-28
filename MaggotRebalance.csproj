@@ -49,13 +49,19 @@
     <Reference Include="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="CoinFlipService.cs" />
     <Compile Include="Commands.cs" />
     <Compile Include="Config.cs" />
     <Compile Include="EventHandlers.cs" />
+    <Compile Include="FacilityUtilities.cs" />
+    <Compile Include="ItemGivingService.cs" />
+    <Compile Include="LuckyRoomService.cs" />
     <Compile Include="MaggotEvents.cs" />
     <Compile Include="MaggotRebalance.cs" />
     <Compile Include="PlayerData.cs" />
+    <Compile Include="PlayerStatService.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SpecialRoundService.cs" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
